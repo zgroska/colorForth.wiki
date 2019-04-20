@@ -25,7 +25,6 @@ Hasznos linkek a GA144 programozásához:
 - [Véletlen számok](https://mschuldt.github.io/www.colorforth.com/random.htm)
 - [GA144 Soros bemenet](https://mschuldt.github.io/www.colorforth.com/serial.htm)
 - [SerDes mester](https://mschuldt.github.io/www.colorforth.com/b978.htm)
-![en.wikipedia.org/wiki/SerDes](https://i.imgur.com/EeJgwfk.png "https://en.wikipedia.org/wiki/SerDes" =50%x50%)
 - [SDI flash](https://mschuldt.github.io/www.colorforth.com/flash.htm)
 - [18-bit SRAM](https://mschuldt.github.io/www.colorforth.com/b1158.htm)
 - [16-bit SRAM](https://mschuldt.github.io/www.colorforth.com/b1360.htm)
