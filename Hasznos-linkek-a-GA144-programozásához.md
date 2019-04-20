@@ -1,5 +1,3 @@
-# Hasznos linkek a GA144 programozásához:
- 
 A [www.colorforth.com](https://mschuldt.github.io/www.colorforth.com)  2015 áprilisi mentése található a [colorforth.org](https://colorforth.org) -on
 
 - [utasításkészlet](https://mschuldt.github.io/www.colorforth.com/inst.htm)
