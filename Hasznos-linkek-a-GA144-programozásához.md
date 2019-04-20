@@ -1,10 +1,6 @@
-# A colorForth az alábbi github oldalon található
-## A [colorforth](https://colorforth.org) a .com helyett az .org -on érhető el
+# Hasznos linkek a GA144 programozásához:
  
-A [www.colorforth.com](https://mschuldt.github.io/www.colorforth.com)  mentése
-2015 április
-
-Hasznos linkek a GA144 programozásához:
+A [www.colorforth.com](https://mschuldt.github.io/www.colorforth.com)  2015 áprilisi mentése található a [colorforth.org](https://colorforth.org) -on
 
 - [utasításkészlet](https://mschuldt.github.io/www.colorforth.com/inst.htm)
 - [Aritmetikai rutinok](https://mschuldt.github.io/www.colorforth.com/arith.htm)
